@@ -1,3 +1,5 @@
-# ミニゲームひろば
+# kasima.jp SNSリンクサイト
 
-黒ねこと遊べるミニゲームサイト。おみくじ、サイコロ、じゃんけん、反応速度テスト、10秒連打、ねこキャッチ。
+TikTok・Instagram・Discord・LINEへのリンク集です。
+
+公開URL: https://ruruprx.github.io/
