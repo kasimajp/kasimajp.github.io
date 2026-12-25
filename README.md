@@ -2,4 +2,4 @@
 
 TikTok・Instagram・Discord・LINEへのリンク集です。
 
-公開URL: https://ruruprx.github.io/
+公開URL: https://kasimajp.github.io/
